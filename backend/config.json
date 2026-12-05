@@ -1,0 +1,23 @@
+{
+  "business_name": "Kavi",
+  "timezone": "Asia/Kolkata",
+  "hours": {
+    "mon": { "open": "09:00", "close": "18:00" },
+    "tue": { "open": "09:00", "close": "18:00" },
+    "wed": { "open": "09:00", "close": "18:00" },
+    "thu": { "open": "09:00", "close": "18:00" },
+    "fri": { "open": "09:00", "close": "18:00" },
+    "sat": { "open": "09:00", "close": "18:00" },
+    "sun": null
+  },
+  "slot_minutes": 30,
+  "last_bookable_slot": "17:30",
+  "holidays": [],
+  "services": [
+    { "name": "Consultation", "duration_min": 30 },
+    { "name": "Follow-up", "duration_min": 30 }
+  ],
+  "support_hours": { "open": "09:00", "close": "18:00" },
+  "handoff": { "after_failed_turns": 2, "callback_enabled": true },
+  "languages": ["en", "hi", "mr"]
+}

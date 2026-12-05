@@ -1,0 +1,51 @@
+:root {
+  /* Core Palette */
+  --kavi-bg: #0a0a0a;
+  --kavi-sidebar: #101010;
+  --kavi-card: #121212;
+  --kavi-elevated: #171717;
+  --kavi-border: #262626;
+  --kavi-border-subtle: #1c1c1c;
+
+  /* Typography Colors */
+  --kavi-text-primary: #f2f2f2;
+  --kavi-text-secondary: #9a9a9a;
+  --kavi-text-dim: #666666;
+
+  /* Brand & Semantic Accents */
+  --kavi-accent: #e8602c;
+  --kavi-glow: #ff7a2e;
+  --kavi-success: #8fe3b0;
+  --kavi-error: #d2543f;
+
+  /* Fonts */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  /* Radii & Spacing */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.375rem;
+}
+
+:root {
+  --kavi-bg: #0A0A0A;
+  --kavi-surface: #121212;
+  --kavi-card: #121212;
+  --kavi-elevated: #171717;
+  --kavi-border: #262626;
+  --kavi-text: #F2F2F2;
+  --kavi-text-primary: #F2F2F2;
+  --kavi-muted: #9A9A9A;
+  --kavi-accent: #E8602C;
+  --kavi-glow: #FF7A2E;
+  --kavi-success: #8FE3B0;
+  --kavi-error: #D2543F;
+
+  --kavi-radius-card: 20px;
+  --kavi-radius-pill: 9999px;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
